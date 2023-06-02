@@ -4,13 +4,12 @@
 
 ### Table of contents
 
-- [macOS Version Compatibility](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/macOS-Version-Compatibility)
-- [IMPORTANT : SMBIOS SETUP](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/SMBios-Setup-(REQUIRED))
-- [Hardware Compatibility](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/Hardware-Compatibility)
-- [Installation](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/Installation)
-- [BIOS Settings](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/BIOS-Settings)
-- [PAT Patch](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/PAT-Patch)
-- [Sleep](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/Fixing-Sleep)
+- [macOS Version Compatibility](https://github.com/tditheo/EFIOC-AMD-FX-ASERIES/wiki/macOS-Version-Compatibility)
+- [Hardware Compatibility](https://github.com/tditheo/EFIOC-AMD-FX-ASERIES/wiki/Hardware-Compatibility)
+- [Installation](https://github.com/tditheo/EFIOC-AMD-FX-ASERIES/wiki/Installation)
+- [BIOS Settings](https://github.com/tditheo/EFIOC-AMD-FX-ASERIES/wiki/BIOS-Settings)
+- [PAT Patch](https://github.com/tditheo/EFIOC-AMD-FX-ASERIES/wiki/PAT-Patch)
+- [Sleep](https://github.com/tditheo/EFIOC-AMD-FX-ASERIES/wiki/Fixing-Sleep)
 
 ### Guides : 
 
